@@ -1,0 +1,218 @@
+
+:root {
+  --bg-color: #f9fafb;            /* Light background */
+  --card-bg: #77a7ad;             /* White cards */
+  --primary-color: #283352;       /* Strong blue */
+  --accent-color: #10b981;        /* Emerald */
+  --text-color: #184ec2;          /* Dark text */
+  --muted-color: #506388;         /* Muted text */
+  --hover-color: #a7da4a;         /* Soft hover */
+  --shadow: rgba(168, 68, 68, 0.08);  /* Light shadow */
+}
+
+[data-theme="dark"] {
+  --bg-color: #754999;
+  --nav-footer-bg: #221125;
+  --section-bg: #0c0e18f1;
+  --card-bg: #1f2937;
+  --primary-color: #3b82f6;
+  --accent-color: #41bd8f;
+  --text-color: #f9fafb;
+  --muted-color: #94a3b8;
+  --hover-color: #301212;
+  --shadow: rgba(255, 255, 255, 0.05);
+}
+
+/* General Body Styles */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--nav-footer-bg, var(--card-bg));
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  color: var(--text-color);
+}
+
+.nav-links a {
+  color: var(--text-color);
+  margin: 0 1rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent-color);
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  color: var(--text-color);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Section Styling */
+.section {
+  background-color: var(--section-bg, transparent);
+  padding: 2rem;
+  opacity: 0;
+  transform: translateY(20px) scale(0.98);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Profile Section */
+.profile {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.profile img {
+  width: 120px;
+  border-radius: 50%;
+  transition: transform 0.5s ease;
+}
+
+.profile img:hover {
+  transform: scale(1.05);
+}
+
+.tags span {
+  margin-right: 1rem;
+  background-color: var(--accent-color);
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  color: #000;
+}
+
+/* Skill Bars */
+.skill-cards .bar {
+  width: 100%;
+  height: 10px;
+  background: #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 5px;
+  position: relative;
+}
+
+.skill-cards .bar::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: var(--progress);
+  background-color: var(--primary-color);
+  transition: width 1s ease-in-out;
+  border-radius: 10px;
+}
+
+/* Cards */
+.card {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: var(--card-bg);
+  box-shadow: 0 4px 6px var(--shadow);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: var(--hover-color);
+}
+
+/* Project Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Social Links */
+.social-links a {
+  display: inline-block;
+  margin-right: 1rem;
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--accent-color);
+}
+
+/* Back to Top */
+#back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  font-size: 20px;
+  display: none;
+  cursor: pointer;
+  z-index: 1000;
+  transition: background-color 0.3s;
+}
+
+#back-to-top:hover {
+  background-color: var(--accent-color);
+}
+
+/* Footer */
+.footer {
+  background: var(--nav-footer-bg, var(--card-bg));
+  color: var(--text-color);
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--muted-color);
+}
+
+.footer a {
+  color: var(--primary-color);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: var(--accent-color);
+}
+
+/* Optional Background Visual */
+.floating-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, transparent 60%, rgba(233, 81, 81, 0.05));
+  pointer-events: none;
+  z-index: 0;
+}

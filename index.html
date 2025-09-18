@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Seif's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="floating-bg"></div>
+
+  <nav class="navbar">
+    <h1>Portfolio</h1>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle">☀️</button>
+    </div>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="profile">
+      <img src="seif.jpg" alt="Profile Photo" />
+      <div>
+        <h2>Hello, I'm Seif</h2>
+        <p>
+          I'm a passionate <strong>Computer Science & Software Engineering</strong> student at 
+          <strong>Helwan University</strong> with a 3.8 GPA and solid skills in web development, algorithms, 
+          software design, data structures, and databases.
+        </p>
+        <div class="tags">
+          <span>💻 Computer Science</span>
+          <span>🎓 Helwan University</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Helwan University</h3>
+      <p>Bachelor of Computer Science – Software Engineering</p>
+      <p><strong>GPA:</strong> 3.8 / 4.0</p>
+      <p><em>2022 – Present</em></p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills & Expertise</h2>
+    <h3>Technical Skills</h3>
+    <div class="skill-cards">
+      <div class="card"><span>HTML5</span><div class="bar" style="--progress: 90%"></div></div>
+      <div class="card"><span>CSS</span><div class="bar" style="--progress: 85%"></div></div>
+      <div class="card"><span>JavaScript</span><div class="bar" style="--progress: 75%"></div></div>
+      <div class="card"><span>Python</span><div class="bar" style="--progress: 82%"></div></div>
+      <div class="card"><span>Java</span><div class="bar" style="--progress: 80%"></div></div>
+      <div class="card"><span>C++</span><div class="bar" style="--progress: 70%"></div></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <img src="chess.jpg" alt="Chess Game Project" />
+        <h4>Chess Game</h4>
+        <p>A Java-based multiplayer chess game with GUI and logic validation.</p>
+      </div>
+      <div class="card">
+        <img src="hospital.jpg" alt="Ibn Al-Haytham System Project" />
+        <h4>Ibn Al-Haytham System</h4>
+        <p>A hospital record and analysis system built with Java Swing.</p>
+      </div>
+      <div class="card">
+        <img src="hotel.jpg" alt="Hotel Management System Project" />
+        <h4>Hotel Management System</h4>
+        <p>A full booking and room control app with data handling in Java.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer class="footer">
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>📧 seif3maad2004@gmail.com</p>
+      <p>📱 +20 1279032309</p>
+      <div class="social-links">
+        <a href="http://www.linkedin.com/in/seif-3maad-42350a357" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      </div>
+    </section>
+    <p>© 2025 Seif Emad. All rights reserved.</p>
+    <p>
+      <a href="#about">About</a> |
+      <a href="#education">Education</a> |
+      <a href="#skills">Skills</a> |
+      <a href="#projects">Projects</a> |
+      <a href="#contact">Contact</a>
+    </p>
+  </footer>
+
+  <button id="back-to-top" title="Back to top">↑</button>
+</body>
+</html>
